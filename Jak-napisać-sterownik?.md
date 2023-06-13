@@ -36,7 +36,7 @@ Przykładowe pobranie danych z API:
 pos = API.main_vehicle_pos
 ```
 
-Tak! Klasa API jest **statyczna**, więc nie trzeba tworzyć obiektu i go przechowywać.
+Tak! Klasa API działa jak klasa **statyczna**, więc nie trzeba tworzyć obiektu i go przechowywać.
 
 # Testowanie sterownika
 
