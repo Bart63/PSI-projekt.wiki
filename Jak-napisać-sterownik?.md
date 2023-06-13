@@ -1,4 +1,4 @@
-Należy stworzyć nową klasę dziedziczącą po klasie _Driver_.
+Należy stworzyć nową klasę dziedziczącą po klasie _Driver_ - katalog _drivers_ w projekcie.
 
 # Opis klasy bazowej _Driver_
 
@@ -25,3 +25,7 @@ API udostępnia aktualne dane z symulacji, na bazie których należy wykonać de
 * `cars_on_road: List[Dict[Direction, int]]` - liczba samochodów na drogach z każdego skrzyżowania,
 * `destinations_pos_list: List[Tuple[float, float]]` - pozycje celów do odwiedzenia (bez ostatecznego - początkowej pozycji),
 * `final_destination_pos: Tuple[float, float]` - pozycja ostatecznego celu. Samochód powinien wrócić na pozycję początkową po odwiedzeniu wszystkich celów. Wtedy symulacja się kończy i podawane są stystyki w terminalu - czas i pokonana odległość.
+
+# Testowanie sterownika
+
+Po napisaniu sterownika należy ustawić w pliku konfiguracyjnym _config.py_ jako stałą **MAIN_VEHICLE_DRIVER** obiekt stworzonego sterownika. Aby przetestować inne mapy można zmienić stałą **SEED**, rozmiar mapy **WIDTH** i **HEIGHT**, wypełnienie mapy **MAP_FILLING** (liczba skrzyżowań), liczbę innych samochodów **NB_DUMMY_VEHICLES** czy czas zmiany sygnalizacji **TRAFFIC_LIGHTS_CHANGE_TICKS** wraz z procentem zmieniających się losowo świateł **TRAFFIC_LIGHTS_CHANGE_PERC**.
