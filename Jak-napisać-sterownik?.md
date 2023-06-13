@@ -26,6 +26,18 @@ API udostępnia aktualne dane z symulacji, na bazie których należy wykonać de
 * `destinations_pos_list: List[Tuple[float, float]]` - pozycje celów do odwiedzenia (bez ostatecznego - początkowej pozycji),
 * `final_destination_pos: Tuple[float, float]` - pozycja ostatecznego celu. Samochód powinien wrócić na pozycję początkową po odwiedzeniu wszystkich celów. Wtedy symulacja się kończy i podawane są stystyki w terminalu - czas i pokonana odległość.
 
+Import API dokonujemy linijką:
+```python
+from simulation.api import API
+```
+
+Przykładowe pobranie danych z API:
+```python
+pos = API.main_vehicle_pos
+```
+
+Tak! Klasa API jest **statyczna**, więc nie trzeba tworzyć obiektu i go przechowywać.
+
 # Testowanie sterownika
 
 Po napisaniu sterownika należy ustawić w pliku konfiguracyjnym _config.py_ jako stałą **MAIN_VEHICLE_DRIVER** obiekt stworzonego sterownika. Aby przetestować inne mapy można zmienić stałą **SEED**, rozmiar mapy **WIDTH** i **HEIGHT**, wypełnienie mapy **MAP_FILLING** (liczba skrzyżowań), liczbę innych samochodów **NB_DUMMY_VEHICLES** czy czas zmiany sygnalizacji **TRAFFIC_LIGHTS_CHANGE_TICKS** wraz z procentem zmieniających się losowo świateł **TRAFFIC_LIGHTS_CHANGE_PERC**.
