@@ -40,4 +40,4 @@ Tak! Klasa API działa jak klasa **statyczna**, więc nie trzeba tworzyć obiekt
 
 # Testowanie sterownika
 
-Po napisaniu sterownika należy ustawić w pliku konfiguracyjnym _config.py_ jako stałą **MAIN_VEHICLE_DRIVER** obiekt stworzonego sterownika. Aby przetestować inne mapy można zmienić stałą **SEED**, rozmiar mapy **WIDTH** i **HEIGHT**, wypełnienie mapy **MAP_FILLING** (liczba skrzyżowań), liczbę innych samochodów **NB_DUMMY_VEHICLES** czy czas zmiany sygnalizacji **TRAFFIC_LIGHTS_CHANGE_TICKS** wraz z procentem zmieniających się losowo świateł **TRAFFIC_LIGHTS_CHANGE_PERC**.
+Po napisaniu sterownika należy ustawić w pliku konfiguracyjnym _config.py_ jako stałą **MAIN_VEHICLE_DRIVER** obiekt stworzonego sterownika. Aby przetestować inne mapy można zmienić stałą **SEED**, rozmiar mapy **WIDTH** i **HEIGHT**, wypełnienie mapy **MAP_FILLING** (liczba skrzyżowań), liczbę innych samochodów **NB_DUMMY_VEHICLES**, liczbę celów **NB_DESTINATIONS**, czy czas zmiany sygnalizacji **TRAFFIC_LIGHTS_CHANGE_TICKS** wraz z procentem zmieniających się losowo świateł **TRAFFIC_LIGHTS_CHANGE_PERC**.
